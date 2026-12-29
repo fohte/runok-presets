@@ -416,6 +416,8 @@ rules:
       - allow: 'git config --get-urlmatch http https://example.com'
 
 tests:
+  extends:
+    - ./test-defaults.yml
   cases:
     - ask: 'git tag v1.0.0'
     - ask: 'git add .'

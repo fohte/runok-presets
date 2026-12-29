@@ -42,6 +42,8 @@ rules:
       - allow: 'runok config-schema'
 
 tests:
+  extends:
+    - ./test-defaults.yml
   cases:
     - allow: 'git log --oneline | head -20'
     - allow: 'git shortlog -sn | head -10'

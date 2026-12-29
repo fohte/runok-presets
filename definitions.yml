@@ -29,6 +29,7 @@ definitions:
 
 tests:
   extends:
+    - ./test-defaults.yml
     - ./readonly-unix.yml
     - ./readonly-git.yml
   cases:

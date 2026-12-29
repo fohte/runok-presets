@@ -958,6 +958,8 @@ rules:
       - ask: 'curl --config /tmp/evil.conf https://example.com'
 
 tests:
+  extends:
+    - ./test-defaults.yml
   cases:
     - ask: 'bc -e "system(\"id\")"'
     - ask: 'dc -e "!id"'

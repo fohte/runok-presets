@@ -9,6 +9,7 @@ Official preset collection for [runok](https://github.com/fohte/runok), a comman
 - `readonly-unix.yml` - Allow rules for read-only Unix commands
 - `readonly-git.yml` - Allow rules for read-only git subcommands
 - `readonly-gh.yml` - Allow rules for read-only gh subcommands
+- `test-defaults.yml` - Default action used only while testing presets
 
 ## Testing
 
@@ -16,6 +17,7 @@ Two kinds of tests exist:
 
 - **Inline tests**: `tests:` field under each rule, verifying that specific rule's allow/ask behavior
 - **Global tests**: `tests.cases` field at the end of a file, for cross-rule integration tests (see `definitions.yml`)
+- Preset tests extend `test-defaults.yml` to pin the default action for unmatched commands to `ask`, independent of the runok version. Add the same `tests.extends` to every new preset file because `tests` is not merged across preset extends.
 
 Run tests per file:
 

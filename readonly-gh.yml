@@ -200,6 +200,8 @@ rules:
           }'
 
 tests:
+  extends:
+    - ./test-defaults.yml
   cases:
     - ask: 'gh attestation download artifact.tar.gz'
     - ask: 'gh pr create --title "test" --body "test"'
